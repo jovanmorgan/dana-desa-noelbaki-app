@@ -1,0 +1,26 @@
+.aksesgate-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: linear-gradient(160deg, var(--nb-navy-deep), var(--nb-navy));
+  color: #fff;
+  font-family: var(--nb-font-body);
+}
+
+.aksesgate-loading__spinner {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.2);
+  border-top-color: var(--nb-gold);
+  animation: aksesgate-spin 0.9s linear infinite;
+}
+
+@keyframes aksesgate-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

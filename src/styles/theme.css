@@ -1,0 +1,153 @@
+/* ==========================================================================
+   Desa Noelbaki — Design Tokens
+   Palet terinspirasi dari kain tenun ikat NTT (emas & merah bata) dipadukan
+   dengan navy institusional agar tetap terasa resmi & tepercaya.
+   ========================================================================== */
+:root {
+  --nb-ink: #16233c;
+  --nb-ink-soft: #4a5568;
+  --nb-navy: #1c2f4d;
+  --nb-navy-deep: #0f1a2e;
+  --nb-navy-950: #0a1220;
+  --nb-gold: #c9962f;
+  --nb-gold-light: #e8c874;
+  --nb-cream: #faf6ec;
+  --nb-cream-soft: #f3ecdb;
+  --nb-sage: #55735b;
+  --nb-danger: #c94f4f;
+  --nb-line: #e6ddc6;
+  --nb-radius: 14px;
+  --nb-radius-lg: 20px;
+  --nb-font-display: "Nunito", sans-serif;
+  --nb-font-body: "Heebo", sans-serif;
+  --nb-shadow: 0 16px 44px rgba(22, 35, 60, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--nb-ink-soft);
+  background-color: var(--nb-cream);
+  font-family: var(--nb-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--nb-ink);
+  font-family: var(--nb-font-display);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* -- Ikat-inspired zigzag divider, penanda khas tenun NTT -- */
+.ikat-divider {
+  height: 16px;
+  width: 100%;
+  background-image:
+    linear-gradient(135deg, var(--nb-gold) 25%, transparent 25%),
+    linear-gradient(225deg, var(--nb-gold) 25%, transparent 25%),
+    linear-gradient(315deg, var(--nb-gold) 25%, transparent 25%),
+    linear-gradient(45deg, var(--nb-gold) 25%, transparent 25%);
+  background-position:
+    0 0,
+    8px 0,
+    8px -8px,
+    0px 8px;
+  background-size: 16px 16px;
+  opacity: 0.9;
+}
+
+.ikat-divider.subtle {
+  opacity: 0.35;
+  height: 10px;
+  background-size: 12px 12px;
+  background-position:
+    0 0,
+    6px 0,
+    6px -6px,
+    0px 6px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 6px;
+  font-family: var(--nb-font-body);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0.7rem 1.6rem;
+  font-size: 0.95rem;
+}
+
+.btn-gold {
+  background: var(--nb-gold);
+  border-color: var(--nb-gold);
+  color: #fff;
+  border-radius: 30px;
+}
+
+.btn-gold:hover {
+  background: var(--nb-navy);
+  border-color: var(--nb-navy);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(28, 47, 77, 0.25);
+}
+
+.btn-outline-light {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.5);
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background: var(--nb-gold);
+  border-color: var(--nb-gold);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn,
+  .service-card,
+  .service-card__icon {
+    transition: none !important;
+  }
+}

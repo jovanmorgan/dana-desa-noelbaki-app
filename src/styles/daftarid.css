@@ -1,0 +1,209 @@
+.daftarid {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(160deg, var(--nb-navy-deep), var(--nb-navy-950));
+}
+
+.daftarid__card {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: var(--nb-radius-lg);
+  padding: 40px 34px;
+  text-align: center;
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5);
+}
+
+.daftarid__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(201, 150, 47, 0.12);
+  color: var(--nb-gold);
+}
+
+.daftarid__card h1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--nb-navy);
+}
+
+.daftarid__sub {
+  font-size: 13px;
+  color: var(--nb-ink-soft);
+  margin: 8px 0 20px;
+  line-height: 1.6;
+}
+
+.daftarid__idbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--nb-cream-soft);
+  border: 1px solid var(--nb-line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+}
+
+.daftarid__idbox span {
+  font-family: monospace;
+  font-size: 12px;
+  color: var(--nb-navy);
+  word-break: break-all;
+  text-align: left;
+}
+
+.daftarid__idbox button {
+  border: none;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px;
+  cursor: pointer;
+  color: var(--nb-navy);
+  flex-shrink: 0;
+}
+
+.daftarid__error {
+  color: var(--nb-danger);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.daftarid__status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13.5px;
+  color: var(--nb-ink-soft);
+  margin-bottom: 12px;
+}
+
+.daftarid__status--ok {
+  color: var(--nb-sage);
+  font-weight: 600;
+}
+
+.daftarid__spin {
+  animation: daftarid-spin 0.9s linear infinite;
+}
+
+@keyframes daftarid-spin {
+  to { transform: rotate(360deg); }
+}
+
+.daftarid__form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.daftarid__form input {
+  flex: 1;
+  border: 1px solid var(--nb-line);
+  border-radius: 50px;
+  padding: 10px 16px;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.daftarid__form input:focus {
+  border-color: var(--nb-gold);
+}
+
+.daftarid__form button {
+  border: none;
+  background: var(--nb-gold);
+  color: #fff;
+  border-radius: 50px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.daftarid__form button:hover:not(:disabled) {
+  background: var(--nb-navy);
+}
+
+.daftarid__message {
+  font-size: 13px;
+  color: var(--nb-navy);
+  margin-bottom: 8px;
+}
+
+.daftarid__back {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.daftarid__back a {
+  color: var(--nb-gold);
+  font-weight: 600;
+}
+
+.daftarid__card hr {
+  border: none;
+  border-top: 1px solid var(--nb-line);
+  margin: 20px 0;
+}
+
+.daftarid__card h2 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.daftarid__empty {
+  font-size: 13px;
+  color: var(--nb-ink-soft);
+}
+
+.daftarid__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.daftarid__list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--nb-cream-soft);
+}
+
+.daftarid__list strong {
+  display: block;
+  font-size: 13px;
+  color: var(--nb-ink);
+}
+
+.daftarid__listid {
+  display: block;
+  font-family: monospace;
+  font-size: 10.5px;
+  color: var(--nb-ink-soft);
+  word-break: break-all;
+}
+
+.daftarid__list button {
+  border: none;
+  background: transparent;
+  color: var(--nb-danger);
+  cursor: pointer;
+  flex-shrink: 0;
+}
